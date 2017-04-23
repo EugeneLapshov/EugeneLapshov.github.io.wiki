@@ -1,7 +1,11 @@
-The application will consist of 3 parts:
+The application will consist of 3 pages:
 		
-View1 - choosing by user fragment and determine time
-View2 - work with text
-View3 - statistics
+Page1 - allows to choose by user a fragment and define time
+Page2 - work with text
+Page3 - shows statistic result
 		
-Add a div for every part.
+Add a div element corresponding one page.
+
+    <div class="page1"></div>
+    <div class="page2"></div>
+    <div class="page3"></div>
