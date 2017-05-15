@@ -21,7 +21,7 @@ Aplication has простой интуитивный понятный интер
 
 Link Tutorial
 
-
+----
 
 In this tutorial, you will learn how to add a DevExtreme widget to an HTML page using jQuery approach. 
 
